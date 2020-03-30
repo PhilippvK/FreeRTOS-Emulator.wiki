@@ -1,4 +1,4 @@
-Welcome to the FreeRTOS-Emulator wiki!
+Welcome to the FreeRTOS-Emulator Wiki pages!
 
 ## Organization
 
