@@ -1,0 +1,1 @@
+The *Eclipse IDE* is currently not supported! Please use [VSCode](VSCode) instead or stick to the Command Line Utilities.
