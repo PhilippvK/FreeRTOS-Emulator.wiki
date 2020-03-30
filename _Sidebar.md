@@ -7,6 +7,7 @@
 3. [Development Environment](Development-Environment)
     - [VSCode](VSCode)
     - [Eclipse IDE](Eclipse-IDE)
+    - [VIM](VIM)
 4. [Example Projects](Example-Projects)
     - [Demo](Demo)
     - [Pong Game](Pong-Game)
