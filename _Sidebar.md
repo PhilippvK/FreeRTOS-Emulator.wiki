@@ -1,12 +1,15 @@
 1. [Introduction](Introduction)
-   - A
-   - B
-   - C
+    - [Context](Context)
+    - [VirtualBox Image](VirtualBox-Image)
 2. [Toolchain Setup](Toolchain-Setup)
+    - [Local Toolchain](Local-Toolchain)
+    - [Remote Toolchain](Remote-Toolchain)
 3. [Development Environment](Development-Environment)
+    - [VSCode](VSCode)
+    - [Eclipse IDE](Eclipse-IDE)
 4. [Example Projects](Example-Projects)
-   - [Demo](Demo)
-   - [Pong Game](Pong-Game)
+    - [Demo](Demo)
+    - [Pong Game](Pong-Game)
 5. [Libraries and APIs](Libraries-and-APIs)
     - [AsyncIO](AsyncIO)
     - [FreeRTOS Kernel](FreeRTOS-Kernel)
