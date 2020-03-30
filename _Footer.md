@@ -1,1 +1,1 @@
-TODO: Custom Footer
+Author: Philipp van Kempen
