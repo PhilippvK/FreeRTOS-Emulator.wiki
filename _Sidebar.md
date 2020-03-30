@@ -1,7 +1,7 @@
 1. [Introduction](Introduction)
-- A
-- B
-- C
+   - A
+   - B
+   - C
 2. [Toolchain Setup](Toolchain-Setup)
 3. [Development Environment](Development-Environment)
 4. [Example Projects](Example-Projects)
