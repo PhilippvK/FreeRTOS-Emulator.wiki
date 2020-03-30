@@ -1,1 +1,10 @@
-TODO: Libraries and APIs
+Libraries are located in the `lib/` directory of this repository.
+
+The following libraries are coming with the emulator:
+
+- **AsyncIO**
+- **FreeRTOS_Kernel**
+- **Gfx**
+- **Trace**
+
+When adding additional libraries, also update the related entries in the `CMakeLists.txt` file before running `cmake ..` from the `build` directory.
