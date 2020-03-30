@@ -7,7 +7,7 @@
 4. [Example Projects](Example-Projects)
 5. [Libraries and APIs](Libraries-and-APIs)
     - [AsyncIO](AsyncIO)
-    - [FreeRTOS_Kernel](FreeRTOS_Kernel)
+    - [FreeRTOS Kernel](FreeRTOS-Kernel)
     - [Gfx](Gfx)
     - [Trace](Trace)
 6. [FAQ](FAQ)
