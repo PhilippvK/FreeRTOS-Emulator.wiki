@@ -2,9 +2,9 @@ Welcome to the FreeRTOS-Emulator wiki!
 
 ## Organization
 
-1. Introduction
-2. Toolchain Setup
-3. Development Environment
-4. Example Projects
-5. Libraries and APIs
-6. FAQ
+1. [Introduction](Introduction)
+2. [Toolchain Setup](Toolchain-Setup)
+3. [Development Environment](Development-Environment)
+4. [Example Projects](Example-Projects)
+5. [Libraries and APIs](Libraries-and-APIs)
+6. [FAQ](FAQ)
