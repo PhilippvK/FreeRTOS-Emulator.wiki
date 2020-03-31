@@ -1,1 +1,1 @@
-Author: Philipp van Kempen
+Authors: Philipp van Kempen, Alex Hoffman
