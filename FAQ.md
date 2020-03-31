@@ -1,1 +1,1 @@
-TODO: FAQ
+This page is empty at the moment.
